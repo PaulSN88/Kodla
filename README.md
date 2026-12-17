@@ -1,5 +1,7 @@
 # Kodla Next
 
+**[Скачать Kodla Next для Windows 10/11 x64 — установщик последней версии](https://github.com/PaulSN88/Kodla/releases/latest/download/Kodla-Setup.exe)**
+
 Сборки для Windows 10/11 и Linux x64. Отдельная установка .NET не нужна.
 
 ## Установка
